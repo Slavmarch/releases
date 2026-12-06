@@ -252,7 +252,7 @@ TEXT_TINT = {"#d6262f": "#ff6b72"}
 def shell(base, current, title, desc, tint, on, head, band_html, body, script):
     return f'''<!doctype html>
 <html lang="{L}"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-3455429014217845"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="theme-color" content="#1b1c20">
