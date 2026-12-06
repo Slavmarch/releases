@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to play Dial Pop: rules, scoring and levels</title>
+<meta name="description" content="The complete Dial Pop guide: how rings and lines work, what pops, alarms, scoring, security levels, the six vault rooms, revives and loot.">
+<link rel="canonical" href="https://lagoonworks.app/dialpop/guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to play Dial Pop: rules, scoring and levels">
+<meta property="og:description" content="The complete Dial Pop guide: how rings and lines work, what pops, alarms, scoring, security levels, the six vault rooms, revives and loot.">
+<meta property="og:url" content="https://lagoonworks.app/dialpop/guide/">
+<meta property="og:image" content="https://lagoonworks.app/dialpop/play/icons/icon-512.png">
+<meta name="theme-color" content="#151c48">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#151c48;--bg2:#1b2356;--panel:#232d63;--line:rgba(185,196,230,.16);--fg:#fff;--txt:#d9def5;--faint:#9aa3cf;--brass:#ffc23d;--ink:#151c48}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.75 "Noto Sans KR",Lexend,system-ui,sans-serif}
+a{color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+.top{max-width:860px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.brand{display:flex;align-items:center;gap:10px;font:700 16px Lexend,sans-serif;color:var(--fg);text-decoration:none;margin-right:auto}
+.brand img{width:30px;height:30px;border-radius:8px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 14px Lexend,sans-serif}
+.top nav a{color:var(--faint);text-decoration:none}
+.top nav a[aria-current]{color:var(--fg)}
+.top nav a:hover{color:var(--fg)}
+.playbtn{background:var(--brass);color:var(--ink)!important;font:700 14px Lexend,sans-serif;padding:7px 14px;border-radius:999px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px 56px}
+h1{font:800 clamp(28px,5vw,40px)/1.2 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:8px 0 10px;text-wrap:balance}
+.lead{font-size:18px;color:var(--txt);margin:0 0 8px}
+.meta{font-size:13px;color:var(--faint);margin:0 0 28px}
+h2{font:700 22px/1.35 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font:700 17px/1.4 Lexend,sans-serif;color:var(--fg);margin:26px 0 6px}
+b,strong{color:var(--fg);font-weight:600}
+li{margin:5px 0}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin:0 0 8px}
+.toc ol{margin:6px 0 0;padding-left:20px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border:1px solid #2b3570;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--fg);font-weight:600}
+figure{margin:20px 0;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+figure svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+figcaption{font-size:14px;color:var(--faint);margin-top:10px}
+.note{background:var(--panel);border-left:3px solid var(--brass);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--txt);display:block}
+.card b{display:block;margin-bottom:4px}
+.card span{font-size:14px;color:var(--faint)}
+a.card:hover{border-color:var(--brass)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{font:600 14px Lexend,sans-serif;background:var(--panel);color:var(--fg);padding:4px 10px;border-radius:8px}
+dl dt{color:var(--fg);font-weight:600;margin-top:22px}
+dl dd{margin:4px 0 0}
+article.entry{padding-top:8px}
+article.entry time{font:600 13px Lexend,sans-serif;color:var(--brass);letter-spacing:.04em}
+article.entry h2{border-top:0;padding-top:0;margin-top:6px}
+.entries>article+article{border-top:1px solid var(--line);margin-top:36px;padding-top:28px}
+footer{border-top:1px solid var(--line);max-width:860px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--faint)}
+footer a{color:var(--faint);text-decoration:none}
+footer a:hover{color:var(--fg)}
+footer .c{margin-left:auto}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><img src="../icon.png" alt="">Dial Pop</a>
+  <nav aria-label="Dial Pop guides"><a href="../guide/" aria-current="page">How to play</a><a href="../strategy/">Strategy</a><a href="../make-10/">Make-10 math</a><a href="../faq/">FAQ</a><a href="../devlog/">Dev notes</a></nav>
+  <a class="playbtn" href="../play/">Play free</a>
+</header>
+<main>
+<h1>How to play Dial Pop</h1>
+
+<p class="lead">Dial Pop is a calm number puzzle about one simple idea: <b>make 10</b>. You turn the rings of a vault dial until numbers that touch along a line add up to 10, and they pop. This page explains every rule, how scoring works and what you unlock along the way.</p>
+<p class="meta">Updated 2026-12-06 · Applies to the iPhone app and the free <a href="../play/">browser version</a></p>
+<div class="toc"><b>On this page</b><ol>
+<li><a href="#board">The board</a></li><li><a href="#turn">A turn, step by step</a></li><li><a href="#pop">What counts as a pop</a></li>
+<li><a href="#alarm">Alarms and the end of a run</a></li><li><a href="#score">Scoring</a></li><li><a href="#levels">Security levels and the six rooms</a></li>
+<li><a href="#revive">Revives</a></li><li><a href="#loot">Loot, titles and the diamond</a></li><li><a href="#modes">Classic and Master</a></li></ol></div>
+
+<h2 id="board">1. The board</h2>
+<p>The board is a round vault dial. It is made of <b>rings</b> stacked around a centre well: three rings in Classic mode, four in Master. Every ring has <b>eight cells</b>, and every cell holds a number from 1 to 9.</p>
+<p>Cells that sit at the same angle form a <b>line</b> (we also call it a spoke) running from the centre to the edge. There are eight lines, like the eight points of a compass. Lines are the only direction that matters: numbers next to each other around a ring never pop together.</p>
+<figure><svg viewBox="0 0 400 400" role="img" aria-label="A three-ring dial. On the top line, 2 and 8 touch and add up to 10."><circle cx="200" cy="200" r="160.0" fill="#10163a" stroke="#3a4a88" stroke-width="3"/><circle cx="200" cy="200" r="40" fill="#232d63" stroke="#3a4a88" stroke-width="2"/><path d="M183.0,155.1 L172.1,126.5 A78.7,78.7 0 0 1 227.9,126.5 L217.0,155.1 A48.0,48.0 0 0 0 183.0,155.1 Z" fill="#ffc23d" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="143.7" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#151c48">2</text><path d="M219.7,156.2 L232.3,128.3 A78.7,78.7 0 0 1 271.7,167.7 L243.8,180.3 A48.0,48.0 0 0 0 219.7,156.2 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="244.8" y="162.2" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#4a9ea6">5</text><path d="M244.9,183.0 L273.5,172.1 A78.7,78.7 0 0 1 273.5,227.9 L244.9,217.0 A48.0,48.0 0 0 0 244.9,183.0 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="263.3" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#a865b0">8</text><path d="M243.8,219.7 L271.7,232.3 A78.7,78.7 0 0 1 232.3,271.7 L219.7,243.8 A48.0,48.0 0 0 0 243.8,219.7 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="244.8" y="251.8" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#67a368">4</text><path d="M217.0,244.9 L227.9,273.5 A78.7,78.7 0 0 1 172.1,273.5 L183.0,244.9 A48.0,48.0 0 0 0 217.0,244.9 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="270.3" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#cf5f5b">1</text><path d="M180.3,243.8 L167.7,271.7 A78.7,78.7 0 0 1 128.3,232.3 L156.2,219.7 A48.0,48.0 0 0 0 180.3,243.8 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="155.2" y="251.8" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#5a80c6">6</text><path d="M155.1,217.0 L126.5,227.9 A78.7,78.7 0 0 1 126.5,172.1 L155.1,183.0 A48.0,48.0 0 0 0 155.1,217.0 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="136.7" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#d8ad4b">3</text><path d="M156.2,180.3 L128.3,167.7 A78.7,78.7 0 0 1 167.7,128.3 L180.3,156.2 A48.0,48.0 0 0 0 156.2,180.3 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="155.2" y="162.2" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#a865b0">8</text><path d="M170.7,122.7 L159.8,94.0 A113.3,113.3 0 0 1 240.2,94.0 L229.3,122.7 A82.7,82.7 0 0 0 170.7,122.7 Z" fill="#ffc23d" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="109.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#151c48">8</text><path d="M233.9,124.6 L246.5,96.6 A113.3,113.3 0 0 1 303.4,153.5 L275.4,166.1 A82.7,82.7 0 0 0 233.9,124.6 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="269.3" y="137.7" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#d8ad4b">3</text><path d="M277.3,170.7 L306.0,159.8 A113.3,113.3 0 0 1 306.0,240.2 L277.3,229.3 A82.7,82.7 0 0 0 277.3,170.7 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="298.0" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#5a80c6">6</text><path d="M275.4,233.9 L303.4,246.5 A113.3,113.3 0 0 1 246.5,303.4 L233.9,275.4 A82.7,82.7 0 0 0 275.4,233.9 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="269.3" y="276.3" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#7f69bf">7</text><path d="M229.3,277.3 L240.2,306.0 A113.3,113.3 0 0 1 159.8,306.0 L170.7,277.3 A82.7,82.7 0 0 0 229.3,277.3 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="305.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#d9844c">2</text><path d="M166.1,275.4 L153.5,303.4 A113.3,113.3 0 0 1 96.6,246.5 L124.6,233.9 A82.7,82.7 0 0 0 166.1,275.4 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="130.7" y="276.3" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#4a9ea6">5</text><path d="M122.7,229.3 L94.0,240.2 A113.3,113.3 0 0 1 94.0,159.8 L122.7,170.7 A82.7,82.7 0 0 0 122.7,229.3 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="102.0" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#4a9ea6">5</text><path d="M124.6,166.1 L96.6,153.5 A113.3,113.3 0 0 1 153.5,96.6 L166.1,124.6 A82.7,82.7 0 0 0 124.6,166.1 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="130.7" y="137.7" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#cf5f5b">1</text><path d="M158.4,90.3 L147.5,61.6 A148.0,148.0 0 0 1 252.5,61.6 L241.6,90.3 A117.3,117.3 0 0 0 158.4,90.3 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="74.3" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#67a368">4</text><path d="M248.1,93.0 L260.7,65.0 A148.0,148.0 0 0 1 335.0,139.3 L307.0,151.9 A117.3,117.3 0 0 0 248.1,93.0 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="293.8" y="113.2" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#5a80c6">6</text><path d="M309.7,158.4 L338.4,147.5 A148.0,148.0 0 0 1 338.4,252.5 L309.7,241.6 A117.3,117.3 0 0 0 309.7,158.4 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="332.7" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#cf5f5b">1</text><path d="M307.0,248.1 L335.0,260.7 A148.0,148.0 0 0 1 260.7,335.0 L248.1,307.0 A117.3,117.3 0 0 0 307.0,248.1 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="293.8" y="300.8" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#d9844c">2</text><path d="M241.6,309.7 L252.5,338.4 A148.0,148.0 0 0 1 147.5,338.4 L158.4,309.7 A117.3,117.3 0 0 0 241.6,309.7 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="200.0" y="339.7" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#c96b8e">9</text><path d="M151.9,307.0 L139.3,335.0 A148.0,148.0 0 0 1 65.0,260.7 L93.0,248.1 A117.3,117.3 0 0 0 151.9,307.0 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="106.2" y="300.8" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#d9844c">2</text><path d="M90.3,241.6 L61.6,252.5 A148.0,148.0 0 0 1 61.6,147.5 L90.3,158.4 A117.3,117.3 0 0 0 90.3,241.6 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="67.3" y="207.0" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#7f69bf">7</text><path d="M93.0,151.9 L65.0,139.3 A148.0,148.0 0 0 1 139.3,65.0 L151.9,93.0 A117.3,117.3 0 0 0 93.0,151.9 Z" fill="#1b2356" stroke="#2b3570" stroke-width="1.5"/><text x="106.2" y="113.2" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="21" fill="#4a9ea6">5</text></svg>
+<figcaption>A Classic board. On the top line, the 2 in the inner ring and the 8 in the middle ring touch and add up to 10, so they pop.</figcaption></figure>
+
+<h2 id="turn">2. A turn, step by step</h2>
+<ol>
+<li><b>Grab a ring and drag.</b> The ring turns in steps of one cell (45 degrees). Its numbers move to new lines while the other rings stay still. If you change your mind, let go back where you started and nothing happens.</li>
+<li><b>Release.</b> The game checks all eight lines.</li>
+<li><b>Pops.</b> Every run of touching numbers that adds up to exactly 10 pops at the same time.</li>
+<li><b>Refill.</b> Numbers further out on that line slide inward to fill the gap, and fresh numbers come in at the edge.</li>
+<li><b>Chain.</b> If the slide creates a new 10, it pops too, with no extra move from you. This can repeat several times; each repeat is a chain step.</li>
+</ol>
+<p>There is no timer. You can look at the board for as long as you like before you turn.</p>
+
+<h2 id="pop">3. What counts as a pop</h2>
+<ul>
+<li>At least <b>two</b> numbers, touching, on the <b>same line</b>.</li>
+<li>Their sum is <b>exactly 10</b>. 9 + 2 = 11 does nothing, and neither does 3 + 4 = 7.</li>
+<li>A run can be as long as the line: 1 + 2 + 7 across all three Classic rings pops all three cells.</li>
+<li>Gaps are not allowed. On the line 3, 5, 7 the 3 and the 7 do not touch, so they do not make 10.</li>
+<li>Several lines can pop on the same turn. That is called a <b>multi-line</b> pop and is worth a bonus.</li>
+</ul>
+<figure><svg viewBox="0 0 280 110" role="img" aria-label="1, 2 and 7 on one line make 10"><text x="8" y="16" font-family="Lexend,sans-serif" font-size="12" fill="#9aa3cf">centre</text><text x="272" y="16" text-anchor="end" font-family="Lexend,sans-serif" font-size="12" fill="#9aa3cf">edge</text><rect x="30" y="28" width="62" height="62" rx="12" fill="#ffc23d" stroke="#3a4a88"/><text x="61.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#151c48">1</text><rect x="100" y="28" width="62" height="62" rx="12" fill="#ffc23d" stroke="#3a4a88"/><text x="131.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#151c48">2</text><rect x="170" y="28" width="62" height="62" rx="12" fill="#ffc23d" stroke="#3a4a88"/><text x="201.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#151c48">7</text></svg>
+<figcaption>A full line in Classic: 1 + 2 + 7 = 10. Using every ring on a line is a <b>Full dial</b>.</figcaption></figure>
+<figure><svg viewBox="0 0 350 110" role="img" aria-label="6 and 4 pop, 9 and 3 stay"><text x="8" y="16" font-family="Lexend,sans-serif" font-size="12" fill="#9aa3cf">centre</text><text x="342" y="16" text-anchor="end" font-family="Lexend,sans-serif" font-size="12" fill="#9aa3cf">edge</text><rect x="30" y="28" width="62" height="62" rx="12" fill="#ffc23d" stroke="#3a4a88"/><text x="61.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#151c48">6</text><rect x="100" y="28" width="62" height="62" rx="12" fill="#ffc23d" stroke="#3a4a88"/><text x="131.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#151c48">4</text><rect x="170" y="28" width="62" height="62" rx="12" fill="#1b2356" stroke="#3a4a88"/><text x="201.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#c96b8e">9</text><rect x="240" y="28" width="62" height="62" rx="12" fill="#1b2356" stroke="#3a4a88"/><text x="271.0" y="72" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="28" fill="#d8ad4b">3</text></svg>
+<figcaption>In Master the 6 and 4 at the centre pop. The 9 and 3 slide inward, and a new number arrives at the edge.</figcaption></figure>
+
+<h2 id="alarm">4. Alarms and the end of a run</h2>
+<p>A turn that pops nothing switches on one <b>alarm lamp</b> at the top of the screen. Three lamps in a row and the vault's security catches you: the run is over. Any turn that pops at least once switches the lamps off again, so the danger is always "three misses in a row", never three misses in total.</p>
+<div class="note">Tip: when two lamps are on, slow down. Count every pair on the board before you turn. The <a href="../strategy/">strategy page</a> has a quick checklist for this moment.</div>
+
+<h2 id="score">5. Scoring</h2>
+<p>Your score is shown as gold coins taken from the vault. It grows from four things.</p>
+<div class="tw"><table>
+<tr><th>What</th><th>Classic (3 rings)</th><th>Master (4 rings)</th></tr>
+<tr><td>Each popped cell in a pair</td><td>100</td><td>100</td></tr>
+<tr><td>Each popped cell in a run of 3</td><td>200</td><td>150</td></tr>
+<tr><td>Each popped cell in a run of 4</td><td>—</td><td>200</td></tr>
+<tr><td>Two lines at once</td><td colspan="2">+500 bonus</td></tr>
+<tr><td>Three lines at once</td><td colspan="2">+1,500 bonus</td></tr>
+<tr><td>Four or more lines at once</td><td colspan="2">+3,000 bonus</td></tr>
+<tr><td>Straight: 1-2-3-4 along a full line (either direction)</td><td>—</td><td>+2,000 bonus</td></tr>
+</table></div>
+<p><b>Chains</b> add 10% to a pop for every chain step after the first, up to +50%. <b>Depth</b> multiplies everything: from security level 7 every pop is worth ×1.5, and from level 13 it is worth ×2.</p>
+<p>Example: in Master you pop 1-2-3-4 down a whole line. That is 4 cells × 200 = 800, plus the 2,000 Straight bonus, so 2,800 coins. At level 13 or deeper the same move is worth 5,600.</p>
+
+<h2 id="levels">6. Security levels and the six rooms</h2>
+<p>Every <b>50,000 coins</b> you break through one more layer of the vault's security, and the <b>security level</b> (LV) at the top of the screen goes up by one. When that happens the board is cleared and refilled with a fresh set of numbers: you have opened a new vault door.</p>
+<p>As you go deeper, the background changes. The six rooms are one long way down through the same vault:</p>
+<div class="tw"><table>
+<tr><th>Room</th><th>Levels</th><th>Coins</th><th>What it looks like</th></tr>
+<tr><td>Entrance</td><td>1</td><td>0 to 49,999</td><td>A painted steel door with chunky plastic buttons</td></tr>
+<tr><td>Security corridor</td><td>2 to 3</td><td>50,000 to 149,999</td><td>Blueprint grid with pencil and set-square marks</td></tr>
+<tr><td>Server room</td><td>4 to 6</td><td>150,000 to 299,999</td><td>Dark glass, quiet neon and blinking server racks</td></tr>
+<tr><td>Vault room</td><td>7 to 12</td><td>300,000 to 599,999</td><td>Art deco wine-red and gold lines (pops ×1.5)</td></tr>
+<tr><td>Bullion store</td><td>13 to 20</td><td>600,000 to 999,999</td><td>Polished metal with gold trim (pops ×2)</td></tr>
+<tr><td>Heart of the vault</td><td>21 and up</td><td>1,000,000+</td><td>Gold (pops ×2)</td></tr>
+</table></div>
+<p>The number colours never change between rooms, so a 7 always looks like a 7. Only the materials around them change.</p>
+
+<h2 id="revive">7. Revives</h2>
+<p>When the third alarm goes off you can choose to continue instead of ending the run. In the app and in the browser this is done by watching a short ad. A revive:</p>
+<ul>
+<li>blows away the inner rings, which almost always opens up new pops,</li>
+<li>switches the alarms off, and</li>
+<li>adds a revive bonus of at least 10% of your current score.</li>
+</ul>
+<p>You can revive up to four times in one run, and reaching a new security level gives back one used revive, up to six in total. If you would rather not watch an ad, just let the timer run out and the run ends normally. Revives are always optional.</p>
+
+<h2 id="loot">8. Loot, titles and the diamond</h2>
+<p>At the end of a run the vault opens and shows the loot your score was worth. There are thirteen pieces to collect on your loot shelf:</p>
+<div class="chips"><span>Coin pouch</span><span>Coin tower</span><span>Cash bundle</span><span>Briefcase</span><span>Master key</span><span>Hard drive</span><span>Access card</span><span>Gold bar</span><span>Gold pile</span><span>Treasure chest</span><span>Gold pocket watch</span><span>Ruby</span><span>Heart of the vault</span></div>
+<p>Your best score also gives you a <b>title</b>, from Explorer through Superstar and Legend up to Mythic. And on the pedestal in the middle of the open vault there is always a grey outline of a diamond. It only becomes real on a run that passes <b>1,000,000 coins</b>.</p>
+
+<h2 id="modes">9. Classic and Master</h2>
+<div class="cards">
+<div class="card"><b>Classic · 3 rings</b><span>Bigger cells that are easy to hit with a thumb. Runs are at most three long, and a run of three is worth double per cell. The best place to start.</span></div>
+<div class="card"><b>Master · 4 rings</b><span>Thirty-two numbers on the board. More to read, more ways to make 10, and the Straight bonus. Harder to survive.</span></div>
+</div>
+<p>Each mode keeps its own best score and its own leaderboard, so a Classic record never competes with a Master one.</p>
+<p>Ready? <a href="../play/">Play Dial Pop in your browser</a>, or read the <a href="../strategy/">strategy guide</a> first.</p>
+
+</main>
+<footer>
+  <a href="../">Dial Pop</a><a href="../play/">Play in browser</a><a href="https://apps.apple.com/app/id6833358949">App Store</a>
+  <a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="mailto:support@lagoonworks.app">support@lagoonworks.app</a>
+  <span class="c">© 2026 Lagoonworks</span>
+</footer>
+</body>
+</html>

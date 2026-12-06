@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every way to make 10 with digits 1 to 9 (number bonds to 10)</title>
+<meta name="description" content="All combinations of the digits 1 to 9 that add up to 10, with two, three or four numbers, patterns worth noticing and ideas for practising number bonds.">
+<link rel="canonical" href="https://lagoonworks.app/dialpop/make-10/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Every way to make 10 with digits 1 to 9 (number bonds to 10)">
+<meta property="og:description" content="All combinations of the digits 1 to 9 that add up to 10, with two, three or four numbers, patterns worth noticing and ideas for practising number bonds.">
+<meta property="og:url" content="https://lagoonworks.app/dialpop/make-10/">
+<meta property="og:image" content="https://lagoonworks.app/dialpop/play/icons/icon-512.png">
+<meta name="theme-color" content="#151c48">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#151c48;--bg2:#1b2356;--panel:#232d63;--line:rgba(185,196,230,.16);--fg:#fff;--txt:#d9def5;--faint:#9aa3cf;--brass:#ffc23d;--ink:#151c48}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.75 "Noto Sans KR",Lexend,system-ui,sans-serif}
+a{color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+.top{max-width:860px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.brand{display:flex;align-items:center;gap:10px;font:700 16px Lexend,sans-serif;color:var(--fg);text-decoration:none;margin-right:auto}
+.brand img{width:30px;height:30px;border-radius:8px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 14px Lexend,sans-serif}
+.top nav a{color:var(--faint);text-decoration:none}
+.top nav a[aria-current]{color:var(--fg)}
+.top nav a:hover{color:var(--fg)}
+.playbtn{background:var(--brass);color:var(--ink)!important;font:700 14px Lexend,sans-serif;padding:7px 14px;border-radius:999px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px 56px}
+h1{font:800 clamp(28px,5vw,40px)/1.2 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:8px 0 10px;text-wrap:balance}
+.lead{font-size:18px;color:var(--txt);margin:0 0 8px}
+.meta{font-size:13px;color:var(--faint);margin:0 0 28px}
+h2{font:700 22px/1.35 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font:700 17px/1.4 Lexend,sans-serif;color:var(--fg);margin:26px 0 6px}
+b,strong{color:var(--fg);font-weight:600}
+li{margin:5px 0}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin:0 0 8px}
+.toc ol{margin:6px 0 0;padding-left:20px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border:1px solid #2b3570;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--fg);font-weight:600}
+figure{margin:20px 0;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+figure svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+figcaption{font-size:14px;color:var(--faint);margin-top:10px}
+.note{background:var(--panel);border-left:3px solid var(--brass);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--txt);display:block}
+.card b{display:block;margin-bottom:4px}
+.card span{font-size:14px;color:var(--faint)}
+a.card:hover{border-color:var(--brass)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{font:600 14px Lexend,sans-serif;background:var(--panel);color:var(--fg);padding:4px 10px;border-radius:8px}
+dl dt{color:var(--fg);font-weight:600;margin-top:22px}
+dl dd{margin:4px 0 0}
+article.entry{padding-top:8px}
+article.entry time{font:600 13px Lexend,sans-serif;color:var(--brass);letter-spacing:.04em}
+article.entry h2{border-top:0;padding-top:0;margin-top:6px}
+.entries>article+article{border-top:1px solid var(--line);margin-top:36px;padding-top:28px}
+footer{border-top:1px solid var(--line);max-width:860px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--faint)}
+footer a{color:var(--faint);text-decoration:none}
+footer a:hover{color:var(--fg)}
+footer .c{margin-left:auto}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><img src="../icon.png" alt="">Dial Pop</a>
+  <nav aria-label="Dial Pop guides"><a href="../guide/">How to play</a><a href="../strategy/">Strategy</a><a href="../make-10/" aria-current="page">Make-10 math</a><a href="../faq/">FAQ</a><a href="../devlog/">Dev notes</a></nav>
+  <a class="playbtn" href="../play/">Play free</a>
+</header>
+<main>
+<h1>Every way to make 10 with digits 1 to 9</h1>
+
+<p class="lead">Dial Pop is built on one of the first things children learn in maths: <b>number bonds to 10</b>, the pairs of numbers that add up to ten. This page lists every way to make 10 with the digits 1 to 9, explains why the skill is so useful, and suggests a few ways to practise it, in the game and away from it.</p>
+<p class="meta">Updated 2026-12-06</p>
+
+<h2>What is a number bond to 10?</h2>
+<p>A number bond is a pair (or group) of numbers that join to make a whole. Bonds to 10 are the pairs 1 + 9, 2 + 8, 3 + 7, 4 + 6 and 5 + 5, plus the same pairs the other way round. They are taught early because so much mental arithmetic leans on them: to add 8 + 5 in your head, most people quietly turn it into 8 + 2 + 3 = 10 + 3 = 13.</p>
+
+<h2>Every way to make 10 with digits 1 to 9</h2>
+<p>In Dial Pop the numbers on the board are always 1 to 9 (no zeros), and a pop needs at least two numbers. Here is the full list of combinations, ignoring order.</p>
+<h3>Two numbers: 5 combinations</h3>
+<div class="chips"><span>1 + 9</span><span>2 + 8</span><span>3 + 7</span><span>4 + 6</span><span>5 + 5</span></div>
+<h3>Three numbers: 8 combinations</h3>
+<div class="chips"><span>1 + 1 + 8</span><span>1 + 2 + 7</span><span>1 + 3 + 6</span><span>1 + 4 + 5</span><span>2 + 2 + 6</span><span>2 + 3 + 5</span><span>2 + 4 + 4</span><span>3 + 3 + 4</span></div>
+<h3>Four numbers: 9 combinations</h3>
+<div class="chips"><span>1 + 1 + 1 + 7</span><span>1 + 1 + 2 + 6</span><span>1 + 1 + 3 + 5</span><span>1 + 1 + 4 + 4</span><span>1 + 2 + 2 + 5</span><span>1 + 2 + 3 + 4</span><span>1 + 3 + 3 + 3</span><span>2 + 2 + 2 + 4</span><span>2 + 2 + 3 + 3</span></div>
+<p>Order matters on a real line, because the numbers have to sit in a row. Counting every order separately there are <b>9</b> ordered pairs, <b>36</b> ordered triples and <b>84</b> ordered groups of four that make 10. For example 1, 2, 7 and 7, 2, 1 and 2, 7, 1 are three different lines that all pop.</p>
+
+<h2>Patterns worth noticing</h2>
+<ul>
+<li><b>9 and 1 are the loners.</b> 9 can only ever pop with a single 1 beside it. A 9 next to anything else is stuck until a 1 arrives.</li>
+<li><b>8 needs 2, or 1 + 1.</b> It appears in just two combinations.</li>
+<li><b>Small numbers are flexible.</b> 1, 2 and 3 appear in most of the three- and four-number groups, so they are rarely dead weight.</li>
+<li><b>5 + 5 is the only pair of equal numbers.</b> Two 5s next to each other always pop.</li>
+<li><b>Four numbers means small numbers.</b> The biggest number in a group of four is 7 (1 + 1 + 1 + 7), and 1 + 2 + 3 + 4 is the only group with four different numbers. In Dial Pop's Master mode, that exact line is the Straight bonus.</li>
+<li><b>Odd and even.</b> Ten is even, so a group always contains an even count of odd numbers: zero, two or four.</li>
+</ul>
+
+<h2>Why practise it with a game?</h2>
+<p>Knowing that 3 + 7 = 10 is one thing; spotting a 3 and a 7 in a busy picture is another. Recognising bonds quickly, without counting, is what teachers call fluency, and fluency comes from many short, low-pressure repetitions. A puzzle with no timer is a good fit: you can take as long as you need, and you get the reward of the pop each time you find one.</p>
+<p>Dial Pop is a game for everyone, not a school product, and it contains ads. If you use it with children, the <a href="../play/">browser version</a> needs no account or install; please play together and keep an eye on the ads.</p>
+
+<h2>Practice ideas away from the screen</h2>
+<ul>
+<li><b>Card pairs.</b> Take the 1 to 9 cards from a deck (plus the 10s as "already ten"). Lay out twelve face up and take away pairs that make 10. Refill and repeat.</li>
+<li><b>Dice race.</b> Roll one die and say its partner to 10 as fast as you can.</li>
+<li><b>Ten frames.</b> Draw a 2 × 5 grid, fill some boxes with dots and ask how many are empty.</li>
+<li><b>Number plates and price tags.</b> On a walk, find two digits next to each other that make 10.</li>
+</ul>
+<p>Once pairs are easy, move to threes: the eight three-number groups above are a good next step, and they are exactly what you need to find longer pops in the game. See the <a href="../strategy/">strategy page</a> for how this turns into bigger scores.</p>
+
+</main>
+<footer>
+  <a href="../">Dial Pop</a><a href="../play/">Play in browser</a><a href="https://apps.apple.com/app/id6833358949">App Store</a>
+  <a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="mailto:support@lagoonworks.app">support@lagoonworks.app</a>
+  <span class="c">© 2026 Lagoonworks</span>
+</footer>
+</body>
+</html>
