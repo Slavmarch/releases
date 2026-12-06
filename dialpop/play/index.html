@@ -60,6 +60,8 @@ main li b, main p b { color: var(--fg); font-weight: 600; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
 .card b { display: block; color: var(--fg); margin-bottom: 4px; }
 .card span { color: var(--faint); font-size: 14px; }
+a.card { text-decoration: none; display: block; }
+a.card:hover { border-color: var(--brass); }
 footer { border-top: 1px solid var(--line); padding: 20px; text-align: center; font-size: 13px; color: var(--faint); }
 footer a { color: var(--faint); margin: 0 8px; }
 [data-ko] { display: none; }
@@ -114,9 +116,18 @@ html[lang="ko"] [data-en] { display: none; }
     <li>한 번 돌려서 두 줄을 같이 터뜨리면 경보 걱정이 줄어요.</li>
     <li>폰에서는 이 페이지를 홈 화면에 추가하면 앱처럼, 인터넷 없이도 할 수 있어요.</li>
   </ul>
+  <h2 data-en>Guides</h2><h2 data-ko>가이드 (영어)</h2>
+  <div class="grid">
+    <a class="card" href="../guide/"><b>How to play</b><span data-en>Every rule, the scoring table and the six vault rooms.</span><span data-ko>규칙, 점수표, 여섯 방 전부.</span></a>
+    <a class="card" href="../strategy/"><b>Strategy</b><span data-en>12 tips for longer runs and bigger scores.</span><span data-ko>더 오래, 더 높게 가는 팁 12개.</span></a>
+    <a class="card" href="../make-10/"><b>Every way to make 10</b><span data-en>All combinations of 1 to 9 that add up to 10.</span><span data-ko>1~9로 10을 만드는 모든 조합.</span></a>
+    <a class="card" href="../faq/"><b>FAQ</b><span data-en>Revives, leaderboards, offline play and privacy.</span><span data-ko>부활, 순위표, 오프라인, 개인정보.</span></a>
+  </div>
 </main>
 <footer>
   <a href="../">Dial Pop</a>
+  <a href="../guide/">Guide</a>
+  <a href="../devlog/">Dev notes</a>
   <a href="../privacy.html" data-en>Privacy</a><a href="../privacy-ko.html" data-ko>개인정보 처리방침</a>
   <a href="../terms.html" data-en>Terms</a><a href="../terms-ko.html" data-ko>이용약관</a>
   <span>© Lagoonworks</span>

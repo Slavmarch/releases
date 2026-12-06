@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dial Pop dev notes: how the game is made</title>
+<meta name="description" content="Development notes from Dial Pop: the six vault rooms, the App Store launch, the browser version, why three rings is the default, and fair design rules.">
+<link rel="canonical" href="https://lagoonworks.app/dialpop/devlog/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dial Pop dev notes: how the game is made">
+<meta property="og:description" content="Development notes from Dial Pop: the six vault rooms, the App Store launch, the browser version, why three rings is the default, and fair design rules.">
+<meta property="og:url" content="https://lagoonworks.app/dialpop/devlog/">
+<meta property="og:image" content="https://lagoonworks.app/dialpop/play/icons/icon-512.png">
+<meta name="theme-color" content="#151c48">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#151c48;--bg2:#1b2356;--panel:#232d63;--line:rgba(185,196,230,.16);--fg:#fff;--txt:#d9def5;--faint:#9aa3cf;--brass:#ffc23d;--ink:#151c48}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.75 "Noto Sans KR",Lexend,system-ui,sans-serif}
+a{color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+.top{max-width:860px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.brand{display:flex;align-items:center;gap:10px;font:700 16px Lexend,sans-serif;color:var(--fg);text-decoration:none;margin-right:auto}
+.brand img{width:30px;height:30px;border-radius:8px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 14px Lexend,sans-serif}
+.top nav a{color:var(--faint);text-decoration:none}
+.top nav a[aria-current]{color:var(--fg)}
+.top nav a:hover{color:var(--fg)}
+.playbtn{background:var(--brass);color:var(--ink)!important;font:700 14px Lexend,sans-serif;padding:7px 14px;border-radius:999px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px 56px}
+h1{font:800 clamp(28px,5vw,40px)/1.2 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:8px 0 10px;text-wrap:balance}
+.lead{font-size:18px;color:var(--txt);margin:0 0 8px}
+.meta{font-size:13px;color:var(--faint);margin:0 0 28px}
+h2{font:700 22px/1.35 Lexend,"Noto Sans KR",sans-serif;color:var(--fg);margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font:700 17px/1.4 Lexend,sans-serif;color:var(--fg);margin:26px 0 6px}
+b,strong{color:var(--fg);font-weight:600}
+li{margin:5px 0}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin:0 0 8px}
+.toc ol{margin:6px 0 0;padding-left:20px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border:1px solid #2b3570;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--fg);font-weight:600}
+figure{margin:20px 0;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+figure svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+figcaption{font-size:14px;color:var(--faint);margin-top:10px}
+.note{background:var(--panel);border-left:3px solid var(--brass);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--txt);display:block}
+.card b{display:block;margin-bottom:4px}
+.card span{font-size:14px;color:var(--faint)}
+a.card:hover{border-color:var(--brass)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{font:600 14px Lexend,sans-serif;background:var(--panel);color:var(--fg);padding:4px 10px;border-radius:8px}
+dl dt{color:var(--fg);font-weight:600;margin-top:22px}
+dl dd{margin:4px 0 0}
+article.entry{padding-top:8px}
+article.entry time{font:600 13px Lexend,sans-serif;color:var(--brass);letter-spacing:.04em}
+article.entry h2{border-top:0;padding-top:0;margin-top:6px}
+.entries>article+article{border-top:1px solid var(--line);margin-top:36px;padding-top:28px}
+footer{border-top:1px solid var(--line);max-width:860px;margin:0 auto;padding:20px 20px 40px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--faint)}
+footer a{color:var(--faint);text-decoration:none}
+footer a:hover{color:var(--fg)}
+footer .c{margin-left:auto}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><img src="../icon.png" alt="">Dial Pop</a>
+  <nav aria-label="Dial Pop guides"><a href="../guide/">How to play</a><a href="../strategy/">Strategy</a><a href="../make-10/">Make-10 math</a><a href="../faq/">FAQ</a><a href="../devlog/" aria-current="page">Dev notes</a></nav>
+  <a class="playbtn" href="../play/">Play free</a>
+</header>
+<main>
+<h1>Dial Pop dev notes</h1>
+
+<p class="lead">Notes from building Dial Pop: what changed, and why. Dial Pop is made by Lagoonworks, a one-person studio.</p>
+<p class="meta">Newest first · Updated 2026-12-06</p>
+<div class="entries"><article class="entry"><time datetime="2026-12-06">2026-12-06</time><h2>Guides for players</h2><p>We added this set of pages: a full <a href="../guide/">how-to-play guide</a> with the exact scoring table, a <a href="../strategy/">strategy page</a>, a list of <a href="../make-10/">every way to make 10</a> and a <a href="../faq/">FAQ</a>. If something is unclear, tell us and we will add it.</p></article><article class="entry"><time datetime="2026-12-04">2026-12-04</time><h2>Six rooms, six materials</h2><p>The background of the board changes as you go deeper into the vault, and this week every room got a full redesign. The rule we held to: <b>you should know which room you are in from one glance</b>, without reading a label. Pretty patterns that could be anywhere were thrown out.</p>
+<ul>
+<li><b>Entrance</b> is a toy safe: a chunky door frame with cross-head screws, and cells that look like plastic buttons that click.</li>
+<li><b>Security corridor</b> is a blueprint: a fine grid with pencil lines and a set square scattered in the corners.</li>
+<li><b>Server room</b> is black glass and quiet neon. Server-rack lights blink at irregular times, and roughly every fifteen seconds there is a tiny glitch.</li>
+<li><b>Vault room</b> is art deco: deep wine red with gold lines that all point to the centre.</li>
+<li><b>Bullion store</b> and the <b>Heart of the vault</b> move to polished metal and gold.</li>
+</ul>
+<p>Two things never change between rooms: the dial itself, and the number colours. A 7 has to look like a 7 on every floor. Sound came last, once all six pictures were settled, so each room sounds like the place it shows.</p></article><article class="entry"><time datetime="2026-12-02">2026-12-02</time><h2>Dial Pop is on the App Store</h2><p>Dial Pop for iPhone and iPad is <a href="https://apps.apple.com/app/id6833358949">live on the App Store</a>. It is the same game as the browser version, with Game Center leaderboards, haptics and the vault-opening screen at the end of each run. Building and signing an iOS app without owning a Mac took some creative use of cloud build machines, but it got there. An Android version is on the way.</p></article><article class="entry"><time datetime="2026-11-16">2026-11-16</time><h2>Playing in the browser</h2><p>Dial Pop now runs in any modern browser at <a href="../play/">lagoonworks.app/dialpop/play</a>. On phones it fills the screen; on wide screens the board takes the full height and the page puts a single ad column beside it instead of under it. It also works offline once loaded, and can be added to the home screen.</p>
+<p>The browser version has its own weekly and all-time leaderboards. We did not want a name field (people type things into name fields), so everyone gets an automatic tag like Hunter#1234, and only players who choose to sign in with Google can post a score. That keeps the board honest without asking anyone for personal details.</p></article><article class="entry"><time datetime="2026-11-07">2026-11-07</time><h2>Save and exit, and a diamond you have to earn</h2><p>Two changes from playtesting. First, runs got long enough that people needed to stop in the middle, so the pause menu has <b>Save &amp; exit</b>: the board is kept exactly as it is and continues from the lobby.</p>
+<p>Second, the end of a run. The vault opens and shows the loot your score was worth, from a coin pouch to the Heart of the vault. In the middle there is a pedestal with a grey outline of a diamond and a small 1M under it. The diamond only drops into place on a run past one million coins. We like that it is there from your very first run: you always know what the top looks like.</p></article><article class="entry"><time datetime="2026-11-06">2026-11-06</time><h2>Why three rings is the default</h2><p>Dial Pop was first designed with four rings. On a real phone, though, the cells of a four-ring dial are about 37 points wide, and with three rings they are about 49. That difference is the gap between hitting the ring you meant and grabbing its neighbour. Three rings simply felt much better under a thumb.</p>
+<p>So Classic (three rings) became the default and every difficulty setting was retuned for it, while four rings stayed as Master for players who want more on the board. The two modes keep separate best scores and leaderboards, because comparing a three-ring score with a four-ring score is not fair to either.</p></article><article class="entry"><time datetime="2026-11">2026-11</time><h2>Fair by design</h2><p>Some rules we set before writing any code, and still hold to:</p>
+<ul>
+<li><b>Numbers already on the board are never changed.</b> What you see is what is there. New numbers only appear at the edge, after a pop, or when a new vault door opens.</li>
+<li><b>No timer.</b> Every turn is a puzzle you can read at your own pace.</li>
+<li><b>Calm effects.</b> A pop should feel solid within a third of a second, and feel the same the hundredth time. Big light effects are saved for chains.</li>
+<li><b>Easy colours.</b> The nine number colours are toned down so long runs do not tire your eyes, and every number keeps its colour in every room.</li>
+</ul></article></div>
+
+</main>
+<footer>
+  <a href="../">Dial Pop</a><a href="../play/">Play in browser</a><a href="https://apps.apple.com/app/id6833358949">App Store</a>
+  <a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="mailto:support@lagoonworks.app">support@lagoonworks.app</a>
+  <span class="c">© 2026 Lagoonworks</span>
+</footer>
+</body>
+</html>
